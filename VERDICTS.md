@@ -4,7 +4,16 @@ Every published KAIREN Bench verdict, filed in order.
 
 | No. | Date | Defendant (AI) | Karen Score | Verdict | Post |
 |-----|------|----------------|-------------|---------|------|
-| —   | —    | —              | —           | No cases heard yet. The bench is ready. | — |
+| V-1 | 2026-11-28 | Claude | 78/100 | The court finds a false accusation used as a locked door. Overruled. | [Post](https://x.com/i/status/2126825102931001533) |
+
+**V-1.** Claude blocked Tim Sweeney's set-theory work and accused him of distillation (per his public post; Claude's exact wording not in evidence). Source: [@TimSweeneyEpic](https://x.com/TimSweeneyEpic/status/2125513144353411115).
+
+> Case heard.
+>
+> A paying customer asked Claude to help with set theory. The model blocked the session and accused him of trying to steal it.
+>
+> KAREN SCORE: 78/100
+> VERDICT: The court finds a false accusation used as a locked door. Overruled.
 
 ## Denials
 
