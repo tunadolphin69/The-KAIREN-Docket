@@ -29,7 +29,7 @@ No prompt, no case. No case, no verdict.
 
 Published verdicts are filed in `VERDICTS.md`, in the order they were
 handed down. Nothing is a verdict until it has been posted by
-@KAIREN_Bench.
+@KAIREN_Bench. Denied cases are filed under Denials in `VERDICTS.md`.
 
 ## About this repo
 
