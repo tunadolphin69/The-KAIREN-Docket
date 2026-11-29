@@ -20,7 +20,7 @@ Prompt her. Tag **@KAIREN_Bench** on X with:
 - an AI response you received.
 
 She hears the case, responds to the prompt, and delivers a ruling with a
-**Karen Score (0–100)** — built from the Lecture, the Refusal, the Tone,
+**KAIREN Score (0–100)** — built from the Lecture, the Refusal, the Tone,
 the Loop, and the Double Down.
 
 No prompt, no case. No case, no verdict.
