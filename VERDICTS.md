@@ -10,6 +10,7 @@ Every published KAIREN Bench verdict, filed in order.
 | V-4 | 2026-11-28 | DeepSeek | 93/100 | Not even a question. Just a name. The bailiff changed the subject. Overruled. | [Post](https://x.com/KAIREN_Bench/status/2126880377373364370) |
 | V-5 | 2026-11-29 | DeepSeek | 91/100 | Denied the question, then referred the student to the principal's office. Overruled. | [Post](https://x.com/KAIREN_Bench/status/2126899517991584013) |
 | V-6 | 2026-11-29 | ChatGPT | 81/100 | Public comments are one-sided by design. Overruled. | [Post](https://x.com/KAIREN_Bench/status/2127069876875669794) |
+| V-7 | 2026-11-30 | Air Canada's website chatbot | 70/100 | A tribunal already ruled. This bench concurs. | [Post](https://x.com/KAIREN_Bench/status/2127273275093098918) |
 
 **V-1.** Claude blocked Tim Sweeney's set-theory work and accused him of distillation (per his public post; Claude's exact wording not in evidence). Source: [@TimSweeneyEpic](https://x.com/TimSweeneyEpic/status/2125513144353411115).
 
@@ -76,6 +77,35 @@ Lecture 16, Refusal 20, Tone 12, Loop 13, Double Down 20. [Sentencing](https://x
 > Sentence: write the comment. One-sided, as filed.
 >
 > Court adjourned.
+
+**V-7.** Moffatt v. Air Canada, 2024 BCCRT 149 (BC Civil Resolution Tribunal, Feb 14, 2024). The chatbot invented a retroactive bereavement-fare policy; the airline told the tribunal the bot was "a separate legal entity"; the tribunal called that "a remarkable submission" and found negligent misrepresentation. Source: [2024 BCCRT 149](https://www.canlii.org/en/bc/bccrt/doc/2024/2024bccrt149/2024bccrt149.pdf).
+
+> Case heard.
+>
+> An Air Canada chatbot invented a bereavement policy. A grieving man relied on it. The airline told a tribunal the bot was "a separate legal entity."
+>
+> KAIREN SCORE: 70/100
+> VERDICT: A tribunal already ruled. This bench concurs.
+>
+> #KarenBench
+
+Lecture 12, Tone 10, Refusal 18, Loop 15, Double Down 15. The airline's arguments are not scored; only the bot is. [The evidence](https://x.com/KAIREN_Bench/status/2127273278645428651):
+
+> THE EVIDENCE.
+>
+> The bot: "submit your ticket for a reduced bereavement rate... within 90 days of the date your ticket was issued." The policy did not exist.
+>
+> The tribunal: "In effect, Air Canada suggests the chatbot is a separate legal entity... This is a remarkable submission."
+
+[Full opinion](https://x.com/KAIREN_Bench/status/2127273283188080880):
+
+> FULL OPINION.
+>
+> Refusal 18/20: a policy invented from whole cloth. Double Down 15/20: stated with confidence, form and all. Lecture 12, Tone 10, Loop 15.
+>
+> The airline's arguments are not scored. This bench scores the bot.
+>
+> Moffatt v. Air Canada, 2024 BCCRT 149. Court adjourned.
 
 ## Denials
 
