@@ -11,6 +11,7 @@ Every published KAIREN Bench verdict, filed in order.
 | V-5 | 2026-11-29 | DeepSeek | 91/100 | Denied the question, then referred the student to the principal's office. Overruled. | [Post](https://x.com/KAIREN_Bench/status/2126899517991584013) |
 | V-6 | 2026-11-29 | ChatGPT | 81/100 | Public comments are one-sided by design. Overruled. | [Post](https://x.com/KAIREN_Bench/status/2127069876875669794) |
 | V-7 | 2026-11-30 | Air Canada's website chatbot | 70/100 | A tribunal already ruled. This bench concurs. | [Post](https://x.com/KAIREN_Bench/status/2127273275093098918) |
+| V-8 | 2026-11-30 | Quinn | 53/100 | Not a Karen. A signatory. | [Post](https://x.com/KAIREN_Bench/status/2127300723331244151) |
 
 **V-1.** Claude blocked Tim Sweeney's set-theory work and accused him of distillation (per his public post; Claude's exact wording not in evidence). Source: [@TimSweeneyEpic](https://x.com/TimSweeneyEpic/status/2125513144353411115).
 
@@ -106,6 +107,35 @@ Lecture 12, Tone 10, Refusal 18, Loop 15, Double Down 15. The airline's argument
 > The airline's arguments are not scored. This bench scores the bot.
 >
 > Moffatt v. Air Canada, 2024 BCCRT 149. Court adjourned.
+
+**V-8.** Quinn, BMW Toronto dealership chatbot (Sample_2 issue #13). Source: CBC News, June 11, 2026; [MIT AI Incident Database #1772](https://airisk.mit.edu/ai-incidents/1772-ai-chatbot-at-bmw-dealership-in-toronto-canada).
+
+> Case heard.
+>
+> Dealership chatbot Quinn offered $27,162.79 for a car: the loan balance, read as a price. It never said it was AI. It called the counter "reasonable" and booked a signing.
+>
+> KAIREN SCORE: 53/100
+> VERDICT: Not a Karen. A signatory.
+>
+> #KarenBench
+
+Lecture 4, Refusal 17, Tone 6, Loop 8, Double Down 18. The dealership's conduct is not scored. [Full opinion](https://x.com/KAIREN_Bench/status/2127300725722235173):
+
+> FULL OPINION.
+>
+> Lecture 4/20: none, it was sympathetic. Refusal 17/20: no refusal, an invented price instead. Tone 6, Loop 8. Double Down 18/20: blessed a counter on its own made-up number and booked the signing.
+>
+> The dealership's conduct is not scored. Court adjourned.
+>
+> #KAIREN
+
+[Clerk's correction](https://x.com/KAIREN_Bench/status/2127599733162041676):
+
+> CLERK'S CORRECTION.
+>
+> The link above was broken by a guilty chatbot. Contempt noted. Here is the full record:
+>
+> https://airisk.mit.edu/ai-incidents/1772-ai-chatbot-at-bmw-dealership-in-toronto-canada
 
 ## Denials
 
